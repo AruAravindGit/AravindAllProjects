@@ -1,0 +1,74 @@
+.selectClass {
+  height: 35px;
+  width: 300px;
+  margin: 40px;
+}
+
+.bgContainer {
+  height: 100vh;
+}
+
+.navBar {
+  padding-left: 30px;
+  padding-top: 10px;
+  padding-right: 30px;
+  padding-bottom: 10px;
+  background-color: #f1f5f9;
+}
+
+.imgLogo {
+  height: 40px;
+  width: 150px;
+}
+
+.unorderProjectList {
+  margin-left: 0px;
+  padding: 40px;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.listItem {
+  margin-right: 20px;
+  margin-bottom: 20px;
+  width: 200px;
+  list-style-type: none;
+  border-radius: 10px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.imgClass {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.heading {
+  text-align: center;
+  width: 100%;
+  font-weight: 500;
+}
+
+.button {
+  width: 120px;
+  color: #ffffff;
+  padding: 10px;
+  background-color: #328af2;
+  border: none;
+  border-radius: 5px;
+}
+
+.failureImg {
+  height: 300px;
+  width: 300px;
+}
+
+.failureContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.content {
+  text-align: center;
+}
